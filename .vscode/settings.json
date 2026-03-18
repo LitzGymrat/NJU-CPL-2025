@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "math.h": "c",
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "ctype.h": "c"
+    },
+    "editor.hover.enabled": "off",
+    "editor.hover.sticky": false,
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "C_Cpp.autocomplete": "disabled",
+    "javascript.suggest.enabled": false,
+    "typescript.suggest.enabled": false
+}
